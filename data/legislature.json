@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T16:39:38+00:00",
+  "generated_at": "2026-12-05T16:49:05+00:00",
   "scan_days": 30,
   "keywords": [
     "anistia",
@@ -77,14 +77,6 @@
     },
     {
       "chamber": "Câmara",
-      "id": 2650486,
-      "number": "PL 5750/2026",
-      "ementa": "Regulamenta o inciso XLVI-A do art. 5º da Constituição Federal, que dispõe sobre o regime legal especial aplicável a integrantes e líderes de organizações criminosas de alta periculosidade ou lesividade, bem como a autores de crimes de alta lesividade cometidos mediante violência ou grave ameaça, alterando o Decreto-Lei nº 3.689, de 3 de outubro de 1941 – Código de Processo Penal; a Lei nº 7.210, de 11 de julho de 1984; a Lei nº 8.072, de 25 de julho de 1990; a Lei nº 9.807, de 13 de julho de 1999; e a Lei nº 15.358, de 24 de março de 2026.",
-      "keyword": "lavagem de dinheiro",
-      "url": "https://www.camara.leg.br/propostas-legislativas/2650486"
-    },
-    {
-      "chamber": "Câmara",
       "id": 2660551,
       "number": "PL 1498/2023",
       "ementa": "Altera a Lei nº 14.133, de 1º de abril de 2021 (Lei de Licitações e Contratos Administrativos), para permitir que associações de pessoas com deficiência possam ser contratadas por dispensa de licitação mesmo que os serviços não sejam prestados exclusivamente por pessoas com deficiência.",
@@ -146,14 +138,6 @@
       "ementa": "Altera a Lei Complementar nº 64, de 18 de maio de 1990 (Lei das Inelegibilidades), para estabelecer prazo de desincompatibilização de vinte e quatro meses para os profissionais do magistério público.",
       "keyword": "inelegibilidade",
       "url": "https://www.camara.leg.br/propostas-legislativas/2655210"
-    },
-    {
-      "chamber": "Câmara",
-      "id": 2650684,
-      "number": "PLP 283/2026",
-      "ementa": "Altera a Lei Complementar nº 64, de 18 de maio de 1990, para incluir entre as causas de inelegibilidade a condenação por crime praticado mediante violência contra a mulher.",
-      "keyword": "inelegibilidade",
-      "url": "https://www.camara.leg.br/propostas-legislativas/2650684"
     }
   ]
 }
