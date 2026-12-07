@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T16:48:36+00:00",
+  "generated_at": "2026-12-07T21:24:22+00:00",
   "scan_days": 30,
   "keywords": [
     "anistia",
@@ -74,6 +74,14 @@
       "ementa": "Dispõe sobre a oferta e a negociação de contratos derivativos não financeiros referenciados em eventos reais ou virtuais não representativos de referencial econômico-financeiro, a critério da Comissão de Valores Mobiliários, e dá outras providências.",
       "keyword": "lavagem de dinheiro",
       "url": "https://www.camara.leg.br/propostas-legislativas/2652515"
+    },
+    {
+      "chamber": "Câmara",
+      "id": 2662380,
+      "number": "PL 4687/2023",
+      "ementa": "Altera a Lei nº 14.133, de 1º de abril de 2021 (Lei de Licitações e Contratos Administrativos), para permitir que os Estados, os Municípios e o Distrito Federal possam prever a obrigatoriedade de programas de integridade em editais de licitação a fim de atender suas necessidades locais.",
+      "keyword": "licitações",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2662380"
     },
     {
       "chamber": "Câmara",
