@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T20:00:58+00:00",
+  "generated_at": "2026-12-09T23:05:32+00:00",
   "scan_days": 30,
   "keywords": [
     "anistia",
@@ -53,6 +53,14 @@
     },
     {
       "chamber": "Câmara",
+      "id": 2662475,
+      "number": "PL 6134/2026",
+      "ementa": "Dispõe sobre a vedação à autorização de reajustes, revisões ou aumentos de tarifas de serviços públicos concedidos ou permitidos pelas agências reguladoras federais.",
+      "keyword": "improbidade",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2662475"
+    },
+    {
+      "chamber": "Câmara",
       "id": 2660506,
       "number": "PL 6009/2026",
       "ementa": "Torna obrigatórias a gratuidade e a oferta regular do transporte público coletivo de passageiros nos dias de eleição, plebiscito ou referendo, em todo o território nacional, e altera a Lei nº 4.737, de 15 de julho de 1965 (Código Eleitoral), e a Lei nº 8.429, de 2 de junho de 1992 (Lei de Improbidade Administrativa).",
@@ -77,11 +85,27 @@
     },
     {
       "chamber": "Câmara",
+      "id": 2662736,
+      "number": "PL 6163/2026",
+      "ementa": "Altera a Lei nº 14.133, de 1º de abril de 2021 (Lei de Licitações e Contratos Administrativos), e a Lei nº 13.303, de 30 de junho de 2016, para tornar obrigatórias, nos contratos de serviços de segurança privada, as medidas de garantia do pagamento das verbas trabalhistas dos empregados da contratada.",
+      "keyword": "licitações",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2662736"
+    },
+    {
+      "chamber": "Câmara",
       "id": 2662380,
       "number": "PL 4687/2023",
       "ementa": "Altera a Lei nº 14.133, de 1º de abril de 2021 (Lei de Licitações e Contratos Administrativos), para permitir que os Estados, os Municípios e o Distrito Federal possam prever a obrigatoriedade de programas de integridade em editais de licitação a fim de atender suas necessidades locais.",
       "keyword": "licitações",
       "url": "https://www.camara.leg.br/propostas-legislativas/2662380"
+    },
+    {
+      "chamber": "Câmara",
+      "id": 2662268,
+      "number": "PL 6120/2026",
+      "ementa": "Institui, no âmbito da administração pública, os procedimentos de classificação de pessoas naturais e jurídicas vinculadas a organização criminosa ultraviolenta, grupo paramilitar ou milícia privada e as medidas administrativas para prevenir e impedir a sua infiltração na administração pública e interromper os fluxos econômicos e patrimoniais relacionados à sua atuação, e altera a Lei nº 14.133, de 1º de abril de 2021.",
+      "keyword": "licitações",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2662268"
     },
     {
       "chamber": "Câmara",
