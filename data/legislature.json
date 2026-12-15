@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:29:30+00:00",
+  "generated_at": "2026-12-15T04:28:51+00:00",
   "scan_days": 30,
   "keywords": [
     "anistia",
@@ -34,6 +34,14 @@
       "ementa": "Dispõe sobre a concessão de anistia a pessoas processadas ou condenadas por participação em manifestações de caráter político relacionadas aos eventos do dia 8 de janeiro de 2023.",
       "keyword": "anistia",
       "url": ""
+    },
+    {
+      "chamber": "Câmara",
+      "id": 2664854,
+      "number": "PL 6258/2026",
+      "ementa": "Altera o art. 59 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), e o art. 42 da Lei nº 11.343, de 23 de agosto de 2006, para fixar a fração de aumento da pena-base por circunstância judicial desfavorável ao agente.",
+      "keyword": "dosimetria",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2664854"
     },
     {
       "chamber": "Câmara",

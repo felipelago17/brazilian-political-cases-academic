@@ -1,6 +1,6 @@
 # Legislative signals (Câmara / Senado open data)
 
-*Auto-generated 2026-12-13 23:29 UTC from the Câmara dos Deputados and Senado Federal open-data APIs. Candidate items only — curated rows live in `trackers/legislative-signals.yaml`. Not legal advice.*
+*Auto-generated 2026-12-15 04:28 UTC from the Câmara dos Deputados and Senado Federal open-data APIs. Candidate items only — curated rows live in `trackers/legislative-signals.yaml`. Not legal advice.*
 
 Keywords: `anistia`, `dosimetria`, `supremo tribunal federal`, `foro privilegiado`, `impeachment`, `lei magnitsky`, `sanções`, `improbidade`, `lavagem de dinheiro`, `corrupção`, `licitações`, `acordo de leniência`, `delação premiada`, `inelegibilidade`, `emendas parlamentares` · Câmara window: proposições presented in the last 30 days · Senado: matérias em tramitação
 
@@ -8,6 +8,7 @@ Keywords: `anistia`, `dosimetria`, `supremo tribunal federal`, `foro privilegiad
 |---|---|---|---|---|
 | Câmara | PL 5916/2026 | Altera o parágrafo único do art. 1º da Lei nº 8.072, de 25 de julho de 1990, para considerar hediondo o homicídio praticado na direção de veículo automotor, quando praticado em concurso com a condução de veículo com capa… | anistia | [link](https://www.camara.leg.br/propostas-legislativas/2655664) |
 | Senado | — | Dispõe sobre a concessão de anistia a pessoas processadas ou condenadas por participação em manifestações de caráter político relacionadas aos eventos do dia 8 de janeiro de 2023. | anistia | [link]() |
+| Câmara | PL 6258/2026 | Altera o art. 59 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), e o art. 42 da Lei nº 11.343, de 23 de agosto de 2006, para fixar a fração de aumento da pena-base por circunstância judicial desfavoráve… | dosimetria | [link](https://www.camara.leg.br/propostas-legislativas/2664854) |
 | Câmara | PL 6007/2026 | Veda o transporte de Ministros do Supremo Tribunal Federal em aeronaves das Forças Armadas, ressalvadas as hipóteses que especifica, e dispõe sobre o ressarcimento dos custos do transporte irregular. | supremo tribunal federal | [link](https://www.camara.leg.br/propostas-legislativas/2660498) |
 | Câmara | PL 6006/2026 | Veda o transporte de Ministros do Supremo Tribunal Federal em aeronaves das Forças Armadas, ressalvadas as hipóteses que especifica, e dispõe sobre o ressarcimento dos custos do transporte irregular. | supremo tribunal federal | [link](https://www.camara.leg.br/propostas-legislativas/2660488) |
 | Câmara | PL 6134/2026 | Dispõe sobre a vedação à autorização de reajustes, revisões ou aumentos de tarifas de serviços públicos concedidos ou permitidos pelas agências reguladoras federais. | improbidade | [link](https://www.camara.leg.br/propostas-legislativas/2662475) |
