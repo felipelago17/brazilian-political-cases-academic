@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T04:28:51+00:00",
+  "generated_at": "2026-12-16T03:28:11+00:00",
   "scan_days": 30,
   "keywords": [
     "anistia",
@@ -98,6 +98,14 @@
       "ementa": "Altera a Lei nº 12.527, de 18 de novembro de 2011 (Lei de Acesso à Informação), para aperfeiçoar os critérios de classificação e de revisão de informações sigilosas, preservadas as informações indispensáveis à segurança da sociedade e do Estado, e assegurar a transparência das informações relativas à aplicação de recursos públicos.",
       "keyword": "corrupção",
       "url": "https://www.camara.leg.br/propostas-legislativas/2663747"
+    },
+    {
+      "chamber": "Câmara",
+      "id": 2665611,
+      "number": "PL 6302/2026",
+      "ementa": "Altera a Lei nº 14.133, de 1º de abril de 2021, para estabelecer hipótese de dispensa de licitação para a contratação do processamento e da transformação de resíduos sólidos por cooperativas de catadores de materiais recicláveis, com fornecimento dos bens resultantes à Administração Pública.",
+      "keyword": "licitações",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2665611"
     },
     {
       "chamber": "Câmara",
