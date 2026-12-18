@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:52:06+00:00",
+  "generated_at": "2026-12-18T14:40:47+00:00",
   "scan_days": 30,
   "keywords": [
     "anistia",
@@ -85,14 +85,6 @@
     },
     {
       "chamber": "Câmara",
-      "id": 2654765,
-      "number": "PL 5884/2026",
-      "ementa": "Institui a Lei das Fronteiras Inteligentes, cria o Programa Nacional Integrado de Proteção e Monitoramento de Fronteiras e Divisas, estabelece mecanismos de inteligência preditiva e integração tecnológica entre órgãos federais e forças de segurança estaduais, e destina recursos provenientes de bens e valores vinculados ao tráfico de drogas para o fortalecimento da segurança fronteiriça e dá outras providências.",
-      "keyword": "lavagem de dinheiro",
-      "url": "https://www.camara.leg.br/propostas-legislativas/2654765"
-    },
-    {
-      "chamber": "Câmara",
       "id": 2664337,
       "number": "PL 6244/2026",
       "ementa": "Altera os arts. 317 e 333 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), e lhe acrescenta o art. 333-A, para tipificar a troca de emendas parlamentares e de outros recursos orçamentários por voto, abstenção, obstrução ou ausência em deliberação legislativa",
@@ -106,6 +98,14 @@
       "ementa": "Altera a Lei nº 12.527, de 18 de novembro de 2011 (Lei de Acesso à Informação), para aperfeiçoar os critérios de classificação e de revisão de informações sigilosas, preservadas as informações indispensáveis à segurança da sociedade e do Estado, e assegurar a transparência das informações relativas à aplicação de recursos públicos.",
       "keyword": "corrupção",
       "url": "https://www.camara.leg.br/propostas-legislativas/2663747"
+    },
+    {
+      "chamber": "Câmara",
+      "id": 2667133,
+      "number": "PL 6382/2026",
+      "ementa": "Institui o Programa Nacional de Incentivo ao Trabalho da Pessoa Idosa – EmpregabilIDADE e o Selo Nacional Empresa Amiga da Pessoa Idosa, e altera a Lei nº 10.741, de 1º de outubro de 2003\n(Estatuto da Pessoa Idosa), e a Lei nº 14.133, de 1º de abril de 2021 (Lei de Licitações e Contratos Administrativos).",
+      "keyword": "licitações",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2667133"
     },
     {
       "chamber": "Câmara",
@@ -162,14 +162,6 @@
       "ementa": "Altera a Lei nº 12.232, de 29 de abril de 2010, para atualizar suas remissões à Lei nº 14.133, de 1º de abril de 2021, disciplinar as licitações e contratações de serviços de comunicação digital, de comunicação institucional e de promoção e ampliar a transparência na execução dos contratos.",
       "keyword": "licitações",
       "url": "https://www.camara.leg.br/propostas-legislativas/2660021"
-    },
-    {
-      "chamber": "Câmara",
-      "id": 2654327,
-      "number": "PL 5870/2026",
-      "ementa": "Altera a Lei nº 14.133, de 1º de abril de 2021 (Lei de Licitações e Contratos), para estabelecer requisitos para a contratação de profissionais do setor artístico pela Administração Pública.",
-      "keyword": "licitações",
-      "url": "https://www.camara.leg.br/propostas-legislativas/2654327"
     },
     {
       "chamber": "Câmara",
