@@ -1,6 +1,6 @@
 # Legislative signals (Câmara / Senado open data)
 
-*Auto-generated 2026-12-22 15:33 UTC from the Câmara dos Deputados and Senado Federal open-data APIs. Candidate items only — curated rows live in `trackers/legislative-signals.yaml`. Not legal advice.*
+*Auto-generated 2026-12-23 15:30 UTC from the Câmara dos Deputados and Senado Federal open-data APIs. Candidate items only — curated rows live in `trackers/legislative-signals.yaml`. Not legal advice.*
 
 Keywords: `anistia`, `dosimetria`, `supremo tribunal federal`, `foro privilegiado`, `impeachment`, `lei magnitsky`, `sanções`, `improbidade`, `lavagem de dinheiro`, `corrupção`, `licitações`, `acordo de leniência`, `delação premiada`, `inelegibilidade`, `emendas parlamentares` · Câmara window: proposições presented in the last 30 days · Senado: matérias em tramitação
 
@@ -18,6 +18,8 @@ Keywords: `anistia`, `dosimetria`, `supremo tribunal federal`, `foro privilegiad
 | Câmara | PL 6244/2026 | Altera os arts. 317 e 333 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), e lhe acrescenta o art. 333-A, para tipificar a troca de emendas parlamentares e de outros recursos orçamentários por voto, abst… | corrupção | [link](https://www.camara.leg.br/propostas-legislativas/2664337) |
 | Câmara | PL 6226/2026 | Altera a Lei nº 12.527, de 18 de novembro de 2011 (Lei de Acesso à Informação), para aperfeiçoar os critérios de classificação e de revisão de informações sigilosas, preservadas as informações indispensáveis à segurança … | corrupção | [link](https://www.camara.leg.br/propostas-legislativas/2663747) |
 | Câmara | PL 6411/2026 | Institui normas de proteção ao trabalho na construção civil e altera a Consolidação das Leis do Trabalho e a Lei nº 14.133, de 1º de abril de 2021, para fortalecer a segurança, o alojamento, a alimentação, o transporte e… | licitações | [link](https://www.camara.leg.br/propostas-legislativas/2667259) |
+| Câmara | PL 6408/2026 | Altera as Leis nº 12.305, de 2 de agosto de 2010, e nº 14.133, de 1º de abril de 2021, para instituir a remuneração pelos serviços ambientais urbanos de recuperação de materiais e ampliar a prioridade das organizações de… | licitações | [link](https://www.camara.leg.br/propostas-legislativas/2667250) |
+| Câmara | PL 6404/2026 | Altera as Leis nº 6.019, de 3 de janeiro de 1974, e nº 14.133, de 1º de abril de 2021, para instituir mecanismos de proteção do pagamento de salários e demais verbas trabalhistas nos contratos de prestação de serviços co… | licitações | [link](https://www.camara.leg.br/propostas-legislativas/2667246) |
 | Câmara | PL 6382/2026 | Institui o Programa Nacional de Incentivo ao Trabalho da Pessoa Idosa – EmpregabilIDADE e o Selo Nacional Empresa Amiga da Pessoa Idosa, e altera a Lei nº 10.741, de 1º de outubro de 2003
 (Estatuto da Pessoa Idosa), e a … | licitações | [link](https://www.camara.leg.br/propostas-legislativas/2667133) |
 | Câmara | PL 6302/2026 | Altera a Lei nº 14.133, de 1º de abril de 2021, para estabelecer hipótese de dispensa de licitação para a contratação do processamento e da transformação de resíduos sólidos por cooperativas de catadores de materiais rec… | licitações | [link](https://www.camara.leg.br/propostas-legislativas/2665611) |

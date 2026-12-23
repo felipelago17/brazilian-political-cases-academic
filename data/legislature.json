@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T15:33:28+00:00",
+  "generated_at": "2026-12-23T15:30:01+00:00",
   "scan_days": 30,
   "keywords": [
     "anistia",
@@ -114,6 +114,22 @@
       "ementa": "Institui normas de proteção ao trabalho na construção civil e altera a Consolidação das Leis do Trabalho e a Lei nº 14.133, de 1º de abril de 2021, para fortalecer a segurança, o alojamento, a alimentação, o transporte e a garantia do pagamento dos salários.",
       "keyword": "licitações",
       "url": "https://www.camara.leg.br/propostas-legislativas/2667259"
+    },
+    {
+      "chamber": "Câmara",
+      "id": 2667250,
+      "number": "PL 6408/2026",
+      "ementa": "Altera as Leis nº 12.305, de 2 de agosto de 2010, e nº 14.133, de 1º de abril de 2021, para instituir a remuneração pelos serviços ambientais urbanos de recuperação de materiais e ampliar a prioridade das organizações de catadores nas contratações públicas.",
+      "keyword": "licitações",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2667250"
+    },
+    {
+      "chamber": "Câmara",
+      "id": 2667246,
+      "number": "PL 6404/2026",
+      "ementa": "Altera as Leis nº 6.019, de 3 de janeiro de 1974, e nº 14.133, de 1º de abril de 2021, para instituir mecanismos de proteção do pagamento de salários e demais verbas trabalhistas nos contratos de prestação de serviços com dedicação exclusiva ou predominância de mão de obra.",
+      "keyword": "licitações",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2667246"
     },
     {
       "chamber": "Câmara",
