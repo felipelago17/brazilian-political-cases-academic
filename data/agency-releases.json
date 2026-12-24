@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T15:49:46+00:00",
+  "generated_at": "2026-12-24T15:44:33+00:00",
   "sources_ok": [
     "DOJ RSS (25)",
     "BIS (52)",
@@ -42,15 +42,5 @@
       "resolved": null
     }
   ],
-  "scan": [
-    {
-      "agency": "DOJ",
-      "title": "Scam Center Strike Force Announces Extradition of Chinese Scam Boss Who Ran Notorious Scam Centers in Burma Targeting Americans",
-      "url": "https://www.justice.gov/usao-dc/pr/scam-center-strike-force-announces-extradition-chinese-scam-boss-who-ran-notorious-scam",
-      "date": "2026-12-22",
-      "matched_keywords": [
-        "extradition"
-      ]
-    }
-  ]
+  "scan": []
 }
