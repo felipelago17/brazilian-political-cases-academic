@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T15:30:01+00:00",
+  "generated_at": "2026-12-24T15:25:47+00:00",
   "scan_days": 30,
   "keywords": [
     "anistia",
@@ -61,6 +61,14 @@
     },
     {
       "chamber": "Câmara",
+      "id": 2667883,
+      "number": "PL 6585/2026",
+      "ementa": "Altera a Lei nº 8.429, de 2 de junho de 1992, para explicitar critérios de configuração do ato de improbidade administrativa consistente em enriquecimento ilícito decorrente da percepção de vantagem indevida por agente público, inclusive detentor de mandato eletivo, em conformidade com as garantias constitucionais aplicáveis.",
+      "keyword": "improbidade",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2667883"
+    },
+    {
+      "chamber": "Câmara",
       "id": 2662475,
       "number": "PL 6134/2026",
       "ementa": "Dispõe sobre a vedação à autorização de reajustes, revisões ou aumentos de tarifas de serviços públicos concedidos ou permitidos pelas agências reguladoras federais.",
@@ -106,6 +114,22 @@
       "ementa": "Altera a Lei nº 12.527, de 18 de novembro de 2011 (Lei de Acesso à Informação), para aperfeiçoar os critérios de classificação e de revisão de informações sigilosas, preservadas as informações indispensáveis à segurança da sociedade e do Estado, e assegurar a transparência das informações relativas à aplicação de recursos públicos.",
       "keyword": "corrupção",
       "url": "https://www.camara.leg.br/propostas-legislativas/2663747"
+    },
+    {
+      "chamber": "Câmara",
+      "id": 2668550,
+      "number": "PL 6937/2026",
+      "ementa": "Altera a Lei nº 9.605, de 12 de fevereiro de 1998, que dispõe sobre as sanções penais e administrativas derivadas de condutas e atividades lesivas ao meio ambiente, e a Lei nº 14.133, de 1º de abril de 2021 (Lei de Licitações e Contratos Administrativos), para prever a figura do infrator ambiental contumaz.",
+      "keyword": "licitações",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2668550"
+    },
+    {
+      "chamber": "Câmara",
+      "id": 2668529,
+      "number": "PL 6920/2026",
+      "ementa": "Institui a Política Nacional de Soberania e Desenvolvimento Tecnológico em Inteligência Artificial – PNSDTIA e estabelece princípios, objetivos, diretrizes e instrumentos destinados ao fortalecimento da capacidade nacional de desenvolvimento, produção, implementação e utilização de tecnologias de inteligência artificial.",
+      "keyword": "licitações",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2668529"
     },
     {
       "chamber": "Câmara",
@@ -202,14 +226,6 @@
       "ementa": "Altera a Lei Complementar nº 64, de 18 de maio de 1990, e a Lei nº 9.504, de 30 de setembro de 1997, para disciplinar as consequências da fraude à cota de gênero nas eleições proporcionais e assegurar a preservação dos mandatos e das posições de suplência das candidatas que não tenham participado da irregularidade.",
       "keyword": "inelegibilidade",
       "url": "https://www.camara.leg.br/propostas-legislativas/2665704"
-    },
-    {
-      "chamber": "Câmara",
-      "id": 2657818,
-      "number": "PLP 315/2026",
-      "ementa": "Altera a Lei Complementar nº 64, de 18 de maio de 1990, para ampliar o prazo de inelegibilidade de magistrados, membros do Ministério Público e membros dos Tribunais de Contas após o afastamento do cargo e para dispor sobre a inelegibilidade de cônjuges, companheiros e parentes de membros dos Tribunais de Contas.",
-      "keyword": "inelegibilidade",
-      "url": "https://www.camara.leg.br/propostas-legislativas/2657818"
     }
   ]
 }
