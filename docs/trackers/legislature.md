@@ -1,6 +1,6 @@
 # Legislative signals (Câmara / Senado open data)
 
-*Auto-generated 2026-12-25 15:28 UTC from the Câmara dos Deputados and Senado Federal open-data APIs. Candidate items only — curated rows live in `trackers/legislative-signals.yaml`. Not legal advice.*
+*Auto-generated 2026-12-26 14:40 UTC from the Câmara dos Deputados and Senado Federal open-data APIs. Candidate items only — curated rows live in `trackers/legislative-signals.yaml`. Not legal advice.*
 
 Keywords: `anistia`, `dosimetria`, `supremo tribunal federal`, `foro privilegiado`, `impeachment`, `lei magnitsky`, `sanções`, `improbidade`, `lavagem de dinheiro`, `corrupção`, `licitações`, `acordo de leniência`, `delação premiada`, `inelegibilidade`, `emendas parlamentares` · Câmara window: proposições presented in the last 30 days · Senado: matérias em tramitação
 
@@ -31,5 +31,4 @@ Keywords: `anistia`, `dosimetria`, `supremo tribunal federal`, `foro privilegiad
 | Câmara | PL 6120/2026 | Institui, no âmbito da administração pública, os procedimentos de classificação de pessoas naturais e jurídicas vinculadas a organização criminosa ultraviolenta, grupo paramilitar ou milícia privada e as medidas administ… | licitações | [link](https://www.camara.leg.br/propostas-legislativas/2662268) |
 | Câmara | PL 1498/2023 | Altera a Lei nº 14.133, de 1º de abril de 2021 (Lei de Licitações e Contratos Administrativos), para permitir que associações de pessoas com deficiência possam ser contratadas por dispensa de licitação mesmo que os servi… | licitações | [link](https://www.camara.leg.br/propostas-legislativas/2660551) |
 | Câmara | PL 5993/2026 | Altera a Lei nº 14.133, de 1º de abril de 2021, para condicionar a contratação direta de material didático à demonstração de não sobreposição ao Programa Nacional do Livro e do Material Didático, à publicidade do termo d… | licitações | [link](https://www.camara.leg.br/propostas-legislativas/2660383) |
-| Câmara | PL 5978/2026 | Altera a Lei nº 12.232, de 29 de abril de 2010, para atualizar suas remissões à Lei nº 14.133, de 1º de abril de 2021, disciplinar as licitações e contratações de serviços de comunicação digital, de comunicação instituci… | licitações | [link](https://www.camara.leg.br/propostas-legislativas/2660021) |
 | Câmara | PLP 352/2026 | Altera a Lei Complementar nº 64, de 18 de maio de 1990, e a Lei nº 9.504, de 30 de setembro de 1997, para disciplinar as consequências da fraude à cota de gênero nas eleições proporcionais e assegurar a preservação dos m… | inelegibilidade | [link](https://www.camara.leg.br/propostas-legislativas/2665704) |
