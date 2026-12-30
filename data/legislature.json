@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T16:13:15+00:00",
+  "generated_at": "2026-12-30T15:46:01+00:00",
   "scan_days": 30,
   "keywords": [
     "anistia",
@@ -26,6 +26,14 @@
       "ementa": "Dispõe sobre a concessão de anistia a pessoas processadas ou condenadas por participação em manifestações de caráter político relacionadas aos eventos do dia 8 de janeiro de 2023.",
       "keyword": "anistia",
       "url": ""
+    },
+    {
+      "chamber": "Câmara",
+      "id": 2667812,
+      "number": "PL 6519/2026",
+      "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, para estabelecer parâmetros específicos para a valoração das circunstâncias judiciais na primeira fase da dosimetria da pena quando o crime for praticado contra mulher no contexto de violência doméstica e familiar.",
+      "keyword": "dosimetria",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2667812"
     },
     {
       "chamber": "Câmara",
@@ -178,6 +186,14 @@
       "ementa": "Institui, no âmbito da administração pública, os procedimentos de classificação de pessoas naturais e jurídicas vinculadas a organização criminosa ultraviolenta, grupo paramilitar ou milícia privada e as medidas administrativas para prevenir e impedir a sua infiltração na administração pública e interromper os fluxos econômicos e patrimoniais relacionados à sua atuação, e altera a Lei nº 14.133, de 1º de abril de 2021.",
       "keyword": "licitações",
       "url": "https://www.camara.leg.br/propostas-legislativas/2662268"
+    },
+    {
+      "chamber": "Câmara",
+      "id": 2668546,
+      "number": "PL 6933/2026",
+      "ementa": "Altera a Lei nº 12.850, de 2 de agosto de 2013, para conferir prioridade na concessão de benefícios da colaboração premiada ao investigado ou acusado que auxiliar na localização de ativos financeiros de alto valor de organizações criminosas.",
+      "keyword": "delação premiada",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2668546"
     },
     {
       "chamber": "Câmara",
