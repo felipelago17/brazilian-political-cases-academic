@@ -1,8 +1,8 @@
 # Agency enforcement releases (DOJ · BIS · OFAC)
 
-*Auto-generated 2026-12-30 16:12 UTC from official DOJ, BIS and OFAC web pages (DOJ via RSS; BIS and OFAC via their HTML listings — OFAC retired its RSS feed in January 2025). Keyword-filtered for Brazil-related items. Public-domain content. Not legal advice.*
+*Auto-generated 2026-12-31 16:28 UTC from official DOJ, BIS and OFAC web pages (DOJ via RSS; BIS and OFAC via their HTML listings — OFAC retired its RSS feed in January 2025). Keyword-filtered for Brazil-related items. Public-domain content. Not legal advice.*
 
-Sources reachable this run: DOJ RSS (25), BIS (52), OFAC (0)
+Sources reachable this run: DOJ RSS (25), BIS (53), OFAC (0)
 
 ## Resolved targets
 
