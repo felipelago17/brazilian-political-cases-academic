@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T15:46:01+00:00",
+  "generated_at": "2026-12-31T15:58:43+00:00",
   "scan_days": 30,
   "keywords": [
     "anistia",
@@ -114,6 +114,14 @@
       "ementa": "Institui a Política Nacional de Soberania e Desenvolvimento Tecnológico em Inteligência Artificial – PNSDTIA e estabelece princípios, objetivos, diretrizes e instrumentos destinados ao fortalecimento da capacidade nacional de desenvolvimento, produção, implementação e utilização de tecnologias de inteligência artificial.",
       "keyword": "licitações",
       "url": "https://www.camara.leg.br/propostas-legislativas/2668529"
+    },
+    {
+      "chamber": "Câmara",
+      "id": 2667831,
+      "number": "PL 6535/2026",
+      "ementa": "Altera a Lei nº 14.133, de 1º de abril de 2021, para disciplinar a utilização de ferramentas automatizadas de análise de dados na prevenção de riscos de sobrepreço nas contratações públicas.",
+      "keyword": "licitações",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2667831"
     },
     {
       "chamber": "Câmara",
