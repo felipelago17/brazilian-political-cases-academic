@@ -1,12 +1,11 @@
 # Legislative signals (Câmara / Senado open data)
 
-*Auto-generated 2026-12-31 15:58 UTC from the Câmara dos Deputados and Senado Federal open-data APIs. Candidate items only — curated rows live in `trackers/legislative-signals.yaml`. Not legal advice.*
+*Auto-generated 2027-01-01 16:21 UTC from the Câmara dos Deputados and Senado Federal open-data APIs. Candidate items only — curated rows live in `trackers/legislative-signals.yaml`. Not legal advice.*
 
 Keywords: `anistia`, `dosimetria`, `supremo tribunal federal`, `foro privilegiado`, `impeachment`, `lei magnitsky`, `sanções`, `improbidade`, `lavagem de dinheiro`, `corrupção`, `licitações`, `acordo de leniência`, `delação premiada`, `inelegibilidade`, `emendas parlamentares` · Câmara window: proposições presented in the last 30 days · Senado: matérias em tramitação
 
 | Chamber | Number | Ementa | Keyword | Link |
 |---|---|---|---|---|
-| Senado | — | Dispõe sobre a concessão de anistia a pessoas processadas ou condenadas por participação em manifestações de caráter político relacionadas aos eventos do dia 8 de janeiro de 2023. | anistia | [link]() |
 | Câmara | PL 6519/2026 | Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, para estabelecer parâmetros específicos para a valoração das circunstâncias judiciais na primeira fase da dosimetria da pena quando o crime for prat… | dosimetria | [link](https://www.camara.leg.br/propostas-legislativas/2667812) |
 | Câmara | PL 6258/2026 | Altera o art. 59 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), e o art. 42 da Lei nº 11.343, de 23 de agosto de 2006, para fixar a fração de aumento da pena-base por circunstância judicial desfavoráve… | dosimetria | [link](https://www.camara.leg.br/propostas-legislativas/2664854) |
 | Câmara | MPV 1408/2026 | Institui regime jurídico transitório destinado à preservação da integridade e da disponibilidade dos depósitos judiciais, dos depósitos administrativos e dos valores destinados ao pagamento de precatórios e requisições d… | supremo tribunal federal | [link](https://www.camara.leg.br/propostas-legislativas/2667676) |
